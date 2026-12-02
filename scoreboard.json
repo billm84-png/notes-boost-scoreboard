@@ -1,160 +1,160 @@
 {
-  "updated_utc": "2026-11-27T03:05:39Z",
+  "updated_utc": "2026-12-02T03:04:49Z",
   "source": "Leadership Notes Boost threads, Butterfly Boardroom",
   "latest_boost": {
-    "date": "2026-11-24",
-    "label": "Tue Nov 24",
-    "read": "final"
+    "date": "2026-12-01",
+    "label": "Tue Dec 1 (early read)",
+    "read": "early"
   },
   "week": {
-    "label": "Week of Nov 23",
-    "start": "2026-11-23",
-    "end": "2026-11-29",
+    "label": "Week of Nov 30",
+    "start": "2026-11-30",
+    "end": "2026-12-06",
     "boosts": [
-      "Tue Nov 24"
+      "Tue Dec 1"
     ],
-    "read": "final"
+    "read": "early"
   },
   "room": {
-    "subscribers": 17413,
-    "followers": 34162,
-    "writers": 69,
-    "median_subscribers": 106,
-    "writers_showed_up": 42,
-    "first_timers": 13,
-    "member_replies_per_note": 6.9
+    "subscribers": 18636,
+    "followers": 38252,
+    "writers": 76,
+    "median_subscribers": 105,
+    "writers_showed_up": 54,
+    "first_timers": 19,
+    "member_replies_per_note": 8.2
   },
   "room_reach": {
-    "subscribers": 17997,
-    "followers": 36894,
-    "members_counted": 85,
-    "room_members": 105,
+    "subscribers": 19459,
+    "followers": 41542,
+    "members_counted": 95,
+    "room_members": 116,
     "hidden_subscriber_counts": 7,
-    "median_subscribers": 92
+    "median_subscribers": 91
   },
   "this_week": {
-    "label": "Week of Nov 23",
-    "writers_showed_up": 42,
-    "first_timers": 5,
-    "member_replies_per_note": 6.9,
-    "notes": 43,
+    "label": "Week of Nov 30",
+    "writers_showed_up": 54,
+    "first_timers": 7,
+    "member_replies_per_note": 8.2,
+    "notes": 55,
     "boosts": 1
   },
   "growth": {
     "since": "2026-11-12",
-    "as_of": "2026-11-26",
+    "as_of": "2026-12-01",
     "members_then": 76,
-    "members_now": 85,
+    "members_now": 95,
     "subscribers": {
       "start": 15630,
-      "now": 17997,
-      "change": 2367,
-      "from_members_growing": 1099,
-      "from_new_members": 1268
+      "now": 19459,
+      "change": 3829,
+      "from_members_growing": 1188,
+      "from_new_members": 2641
     },
     "followers": {
       "start": 30861,
-      "now": 36894,
-      "change": 6033,
-      "from_members_growing": 2617,
-      "from_new_members": 3416
+      "now": 41542,
+      "change": 10681,
+      "from_members_growing": 3523,
+      "from_new_members": 7158
     }
   },
   "playbook": {
-    "early_replies": 7.4,
-    "late_replies": 5.4,
-    "text_only_replies": 8,
-    "with_image_replies": 4.9
+    "early_replies": 9.3,
+    "late_replies": 4,
+    "text_only_replies": 8.7,
+    "with_image_replies": 5.8
   },
   "leaderboards": {
     "most_generous": [
       {
         "rank": 1,
-        "name": "3 Questions Deep",
-        "value": 21,
-        "url": "https://substack.com/@3questionsdeep"
+        "name": "Andrew Auld♾️",
+        "value": 42,
+        "url": "https://substack.com/@andrewauld"
       },
       {
         "rank": 2,
-        "name": "Bryan Murray",
-        "value": 19,
-        "url": "https://substack.com/@chooseacp"
+        "name": "Natasha Vondracek",
+        "value": 31,
+        "url": "https://substack.com/@natashavondracek"
       },
       {
         "rank": 3,
-        "name": "Melanie Wild-Schleiffelder",
-        "value": 17,
-        "url": "https://substack.com/@mynuways"
+        "name": "Dean M. Watzman",
+        "value": 25,
+        "url": "https://substack.com/@deanmwatzman"
       },
       {
         "rank": 4,
-        "name": "Peter Floer",
-        "value": 16,
-        "url": "https://substack.com/@peterfloer"
+        "name": "Bonnie Sheldon",
+        "value": 21,
+        "url": "https://substack.com/@bonniesheldon"
       },
       {
         "rank": 5,
-        "name": "Bonnie Sheldon",
-        "value": 15,
-        "url": "https://substack.com/@bonniesheldon"
+        "name": "Andrew D Thompson",
+        "value": 16,
+        "url": "https://substack.com/@andrewdthompson"
       }
     ],
     "best_conversation": [
       {
         "rank": 1,
-        "name": "Julie (Taken as Read)",
-        "value": 16,
-        "url": "https://substack.com/@takenasread/note/c-395646571"
+        "name": "Bryan Murray",
+        "value": 18,
+        "url": "https://substack.com/@chooseacp/note/c-383484517"
       },
       {
         "rank": 2,
-        "name": "Bryan Murray",
-        "value": 13,
-        "url": "https://substack.com/@chooseacp/note/c-342966172"
+        "name": "KJ Green (Solo Star)",
+        "value": 18,
+        "url": "https://substack.com/@insidesolostar/note/c-399081548"
       },
       {
         "rank": 3,
-        "name": "Bonnie Sheldon",
-        "value": 12,
-        "url": "https://substack.com/@bonniesheldon/note/c-395134650"
+        "name": "Ryan Furlong",
+        "value": 15,
+        "url": "https://substack.com/@ryanfurlong/note/c-401240683"
       },
       {
         "rank": 4,
-        "name": "Dan McKeown",
-        "value": 11,
-        "url": "https://substack.com/@danmckeownoig/note/c-393801700"
+        "name": "Dr. Hui  | The Prevention Edge",
+        "value": 15,
+        "url": "https://substack.com/@huizukauskas/note/c-393768259"
       },
       {
         "rank": 5,
-        "name": "Steve Miska",
-        "value": 10,
-        "url": "https://substack.com/@wranglingandwriting/note/c-390129321"
+        "name": "Dean M. Watzman",
+        "value": 14,
+        "url": "https://substack.com/@deanmwatzman/note/c-401247333"
       }
     ],
     "welcome_crew": [
       {
         "rank": 1,
-        "name": "Julie (Taken as Read)",
+        "name": "Andrew Auld♾️",
         "value": 6,
-        "url": "https://substack.com/@takenasread"
+        "url": "https://substack.com/@andrewauld"
       },
       {
         "rank": 2,
-        "name": "Marijana Jarc",
-        "value": 4,
-        "url": "https://substack.com/@marijanajarc"
+        "name": "Cate Burnett Fierbaugh ACC",
+        "value": 5,
+        "url": "https://substack.com/@cateburnettfierbaugh"
       },
       {
         "rank": 3,
-        "name": "Pascal Thibodeau",
-        "value": 4,
-        "url": "https://substack.com/@pascalwrites"
+        "name": "Amanda Wallman",
+        "value": 5,
+        "url": "https://substack.com/@amandawallman"
       },
       {
         "rank": 4,
-        "name": "Jules Glanzer",
-        "value": 3,
-        "url": "https://substack.com/@inhisstepsinmyshoes"
+        "name": "Dean M. Watzman",
+        "value": 5,
+        "url": "https://substack.com/@deanmwatzman"
       },
       {
         "rank": 5,
@@ -165,153 +165,189 @@
     ],
     "on_a_streak": [
       {
+        "rank": 22,
+        "name": "3 Questions Deep",
+        "value": 2,
+        "url": "https://substack.com/@3questionsdeep"
+      },
+      {
         "rank": 1,
         "name": "Aaron Khoo",
-        "value": 6,
+        "value": 7,
         "url": "https://substack.com/@thespacebetweenlifts"
       },
       {
-        "rank": 22,
+        "rank": 19,
         "name": "Amanda Brandon",
-        "value": 2,
+        "value": 3,
         "url": "https://substack.com/@theknownleader"
       },
       {
-        "rank": 12,
+        "rank": 10,
         "name": "Amit Sharma (Health & Business)",
-        "value": 5,
+        "value": 6,
         "url": "https://substack.com/@itsamitsharma"
       },
       {
-        "rank": 18,
+        "rank": 16,
         "name": "Andre Crane",
-        "value": 3,
+        "value": 4,
         "url": "https://substack.com/@andrecrane"
       },
       {
         "rank": 2,
         "name": "Andrew D Thompson",
-        "value": 6,
+        "value": 7,
         "url": "https://substack.com/@andrewdthompson"
       },
       {
-        "rank": 16,
+        "rank": 14,
         "name": "Andrew Thompson",
-        "value": 4,
+        "value": 5,
         "url": "https://substack.com/@andrewdthompson11"
       },
       {
-        "rank": 17,
+        "rank": 23,
+        "name": "Antrell Rainey MBA",
+        "value": 2,
+        "url": "https://substack.com/@antrellrainey"
+      },
+      {
+        "rank": 15,
         "name": "Bill Clarke at Unlikely Things",
-        "value": 4,
+        "value": 5,
         "url": "https://substack.com/@billclarke"
       },
       {
         "rank": 3,
         "name": "Bonnie Sheldon",
-        "value": 6,
+        "value": 7,
         "url": "https://substack.com/@bonniesheldon"
       },
       {
-        "rank": 19,
+        "rank": 17,
         "name": "Brand Perception Studio",
-        "value": 3,
+        "value": 4,
         "url": "https://substack.com/@brandperceptionstudio"
       },
       {
-        "rank": 13,
+        "rank": 24,
+        "name": "Bri Leiðarljós",
+        "value": 2,
+        "url": "https://substack.com/@heartbeatsharborswildheartbeat"
+      },
+      {
+        "rank": 11,
         "name": "Bryan Murray",
-        "value": 5,
+        "value": 6,
         "url": "https://substack.com/@chooseacp"
       },
       {
         "rank": 4,
         "name": "Coach Brian Carver",
-        "value": 6,
+        "value": 7,
         "url": "https://substack.com/@elevationleadership"
       },
       {
         "rank": 5,
         "name": "Dan McKeown",
-        "value": 6,
+        "value": 7,
         "url": "https://substack.com/@danmckeownoig"
       },
       {
         "rank": 6,
         "name": "David Roy",
-        "value": 6,
+        "value": 7,
         "url": "https://substack.com/@davidroy25"
       },
       {
-        "rank": 23,
+        "rank": 20,
         "name": "Dr. Hui  | The Prevention Edge",
-        "value": 2,
+        "value": 3,
         "url": "https://substack.com/@huizukauskas"
       },
       {
-        "rank": 20,
+        "rank": 18,
         "name": "Jules Glanzer",
-        "value": 3,
+        "value": 4,
         "url": "https://substack.com/@inhisstepsinmyshoes"
       },
       {
-        "rank": 21,
-        "name": "Julie (Taken as Read)",
-        "value": 3,
-        "url": "https://substack.com/@takenasread"
-      },
-      {
-        "rank": 14,
+        "rank": 12,
         "name": "Kimberly",
-        "value": 5,
+        "value": 6,
         "url": "https://substack.com/@keepcommandcarryon"
       },
       {
         "rank": 7,
         "name": "KJ Green (Solo Star)",
-        "value": 6,
+        "value": 7,
         "url": "https://substack.com/@insidesolostar"
       },
       {
-        "rank": 8,
-        "name": "Marijana Jarc",
-        "value": 6,
-        "url": "https://substack.com/@marijanajarc"
+        "rank": 25,
+        "name": "Kylene Toney",
+        "value": 2,
+        "url": "https://substack.com/@kylenetoney"
       },
       {
-        "rank": 9,
-        "name": "Melanie Wild-Schleiffelder",
-        "value": 6,
-        "url": "https://substack.com/@mynuways"
+        "rank": 26,
+        "name": "My View from Inside by Odile",
+        "value": 2,
+        "url": "https://substack.com/@myviewfrominside1"
       },
       {
-        "rank": 15,
+        "rank": 13,
         "name": "Pascal Thibodeau",
-        "value": 5,
+        "value": 6,
         "url": "https://substack.com/@pascalwrites"
       },
       {
-        "rank": 10,
+        "rank": 27,
+        "name": "Peter Floer",
+        "value": 2,
+        "url": "https://substack.com/@peterfloer"
+      },
+      {
+        "rank": 28,
+        "name": "Petra Benes",
+        "value": 2,
+        "url": "https://substack.com/@petrabenes"
+      },
+      {
+        "rank": 8,
         "name": "Ralitsa Bakoeva",
-        "value": 6,
+        "value": 7,
         "url": "https://substack.com/@ralitsabakoeva"
       },
       {
-        "rank": 24,
-        "name": "Sharon Hull",
+        "rank": 29,
+        "name": "Ryan Stemen",
         "value": 2,
-        "url": "https://substack.com/@sharonhull"
+        "url": "https://substack.com/@ryanstemen"
       },
       {
-        "rank": 11,
+        "rank": 30,
+        "name": "Samantha (Strategic Friction)",
+        "value": 2,
+        "url": "https://substack.com/@strategicfrictionadvisory"
+      },
+      {
+        "rank": 9,
         "name": "Stephanie Dawn Clark",
-        "value": 6,
+        "value": 7,
         "url": "https://substack.com/@stephaniedawnclark"
       },
       {
-        "rank": 25,
-        "name": "Todd McKeever",
+        "rank": 31,
+        "name": "Steve Miska",
         "value": 2,
+        "url": "https://substack.com/@wranglingandwriting"
+      },
+      {
+        "rank": 21,
+        "name": "Todd McKeever",
+        "value": 3,
         "url": "https://substack.com/@toddmckeever1"
       }
     ]
@@ -320,91 +356,91 @@
     "most_generous": [
       {
         "rank": 1,
-        "name": "3 Questions Deep",
-        "value": 21,
-        "url": "https://substack.com/@3questionsdeep"
+        "name": "Andrew Auld♾️",
+        "value": 42,
+        "url": "https://substack.com/@andrewauld"
       },
       {
         "rank": 2,
-        "name": "Bryan Murray",
-        "value": 19,
-        "url": "https://substack.com/@chooseacp"
+        "name": "Natasha Vondracek",
+        "value": 31,
+        "url": "https://substack.com/@natashavondracek"
       },
       {
         "rank": 3,
-        "name": "Melanie Wild-Schleiffelder",
-        "value": 17,
-        "url": "https://substack.com/@mynuways"
+        "name": "Dean M. Watzman",
+        "value": 25,
+        "url": "https://substack.com/@deanmwatzman"
       },
       {
         "rank": 4,
-        "name": "Peter Floer",
-        "value": 16,
-        "url": "https://substack.com/@peterfloer"
+        "name": "Bonnie Sheldon",
+        "value": 21,
+        "url": "https://substack.com/@bonniesheldon"
       },
       {
         "rank": 5,
-        "name": "Bonnie Sheldon",
-        "value": 15,
-        "url": "https://substack.com/@bonniesheldon"
+        "name": "Andrew D Thompson",
+        "value": 16,
+        "url": "https://substack.com/@andrewdthompson"
       }
     ],
     "best_conversation": [
       {
         "rank": 1,
-        "name": "Julie (Taken as Read)",
-        "value": 16,
-        "url": "https://substack.com/@takenasread/note/c-395646571"
+        "name": "Bryan Murray",
+        "value": 18,
+        "url": "https://substack.com/@chooseacp/note/c-383484517"
       },
       {
         "rank": 2,
-        "name": "Bryan Murray",
-        "value": 13,
-        "url": "https://substack.com/@chooseacp/note/c-342966172"
+        "name": "KJ Green (Solo Star)",
+        "value": 18,
+        "url": "https://substack.com/@insidesolostar/note/c-399081548"
       },
       {
         "rank": 3,
-        "name": "Bonnie Sheldon",
-        "value": 12,
-        "url": "https://substack.com/@bonniesheldon/note/c-395134650"
+        "name": "Ryan Furlong",
+        "value": 15,
+        "url": "https://substack.com/@ryanfurlong/note/c-401240683"
       },
       {
         "rank": 4,
-        "name": "Dan McKeown",
-        "value": 11,
-        "url": "https://substack.com/@danmckeownoig/note/c-393801700"
+        "name": "Dr. Hui  | The Prevention Edge",
+        "value": 15,
+        "url": "https://substack.com/@huizukauskas/note/c-393768259"
       },
       {
         "rank": 5,
-        "name": "Steve Miska",
-        "value": 10,
-        "url": "https://substack.com/@wranglingandwriting/note/c-390129321"
+        "name": "Dean M. Watzman",
+        "value": 14,
+        "url": "https://substack.com/@deanmwatzman/note/c-401247333"
       }
     ],
     "welcome_crew": [
       {
         "rank": 1,
-        "name": "Julie (Taken as Read)",
+        "name": "Andrew Auld♾️",
         "value": 6,
-        "url": "https://substack.com/@takenasread"
+        "url": "https://substack.com/@andrewauld"
       },
       {
         "rank": 2,
-        "name": "Marijana Jarc",
-        "value": 4,
-        "url": "https://substack.com/@marijanajarc"
+        "name": "Amanda Wallman",
+        "value": 5,
+        "url": "https://substack.com/@amandawallman"
       },
       {
         "rank": 3,
-        "name": "Pascal Thibodeau",
-        "value": 4,
-        "url": "https://substack.com/@pascalwrites"
+        "name": "Cate Burnett Fierbaugh ACC",
+        "value": 5,
+        "url": "https://substack.com/@cateburnettfierbaugh"
       },
       {
         "rank": 4,
-        "name": "Brand Perception Studio",
-        "value": 3,
-        "url": "https://substack.com/@brandperceptionstudio"
+        "name": "Dean M. Watzman",
+        "value": 5,
+        "url": "https://substack.com/@deanmwatzman"
       },
       {
         "rank": 5,
@@ -418,122 +454,152 @@
     {
       "name": "Aaron Khoo",
       "url": "https://substack.com/@thespacebetweenlifts",
-      "boosts_dropped": 6,
-      "current_streak": 6
+      "boosts_dropped": 7,
+      "current_streak": 7
     },
     {
       "name": "Andrew D Thompson",
       "url": "https://substack.com/@andrewdthompson",
-      "boosts_dropped": 6,
-      "current_streak": 6
+      "boosts_dropped": 7,
+      "current_streak": 7
     },
     {
       "name": "Bonnie Sheldon",
       "url": "https://substack.com/@bonniesheldon",
-      "boosts_dropped": 6,
-      "current_streak": 6
+      "boosts_dropped": 7,
+      "current_streak": 7
     },
     {
       "name": "Coach Brian Carver",
       "url": "https://substack.com/@elevationleadership",
-      "boosts_dropped": 6,
-      "current_streak": 6
+      "boosts_dropped": 7,
+      "current_streak": 7
     },
     {
       "name": "Dan McKeown",
       "url": "https://substack.com/@danmckeownoig",
-      "boosts_dropped": 6,
-      "current_streak": 6
+      "boosts_dropped": 7,
+      "current_streak": 7
     },
     {
       "name": "David Roy",
       "url": "https://substack.com/@davidroy25",
-      "boosts_dropped": 6,
-      "current_streak": 6
+      "boosts_dropped": 7,
+      "current_streak": 7
     },
     {
       "name": "KJ Green (Solo Star)",
       "url": "https://substack.com/@insidesolostar",
+      "boosts_dropped": 7,
+      "current_streak": 7
+    },
+    {
+      "name": "Ralitsa Bakoeva",
+      "url": "https://substack.com/@ralitsabakoeva",
+      "boosts_dropped": 7,
+      "current_streak": 7
+    },
+    {
+      "name": "Stephanie Dawn Clark",
+      "url": "https://substack.com/@stephaniedawnclark",
+      "boosts_dropped": 7,
+      "current_streak": 7
+    },
+    {
+      "name": "Amit Sharma (Health & Business)",
+      "url": "https://substack.com/@itsamitsharma",
       "boosts_dropped": 6,
       "current_streak": 6
+    },
+    {
+      "name": "Bryan Murray",
+      "url": "https://substack.com/@chooseacp",
+      "boosts_dropped": 6,
+      "current_streak": 6
+    },
+    {
+      "name": "Kimberly",
+      "url": "https://substack.com/@keepcommandcarryon",
+      "boosts_dropped": 6,
+      "current_streak": 6
+    },
+    {
+      "name": "Pascal Thibodeau",
+      "url": "https://substack.com/@pascalwrites",
+      "boosts_dropped": 6,
+      "current_streak": 6
+    },
+    {
+      "name": "3 Questions Deep",
+      "url": "https://substack.com/@3questionsdeep",
+      "boosts_dropped": 6,
+      "current_streak": 2
+    },
+    {
+      "name": "Kylene Toney",
+      "url": "https://substack.com/@kylenetoney",
+      "boosts_dropped": 6,
+      "current_streak": 2
+    },
+    {
+      "name": "Peter Floer",
+      "url": "https://substack.com/@peterfloer",
+      "boosts_dropped": 6,
+      "current_streak": 2
+    },
+    {
+      "name": "Steve Miska",
+      "url": "https://substack.com/@wranglingandwriting",
+      "boosts_dropped": 6,
+      "current_streak": 2
+    },
+    {
+      "name": "Cate Burnett Fierbaugh ACC",
+      "url": "https://substack.com/@cateburnettfierbaugh",
+      "boosts_dropped": 6,
+      "current_streak": 1
     },
     {
       "name": "Marijana Jarc",
       "url": "https://substack.com/@marijanajarc",
       "boosts_dropped": 6,
-      "current_streak": 6
+      "current_streak": 0
     },
     {
       "name": "Melanie Wild-Schleiffelder",
       "url": "https://substack.com/@mynuways",
       "boosts_dropped": 6,
-      "current_streak": 6
-    },
-    {
-      "name": "Ralitsa Bakoeva",
-      "url": "https://substack.com/@ralitsabakoeva",
-      "boosts_dropped": 6,
-      "current_streak": 6
-    },
-    {
-      "name": "Stephanie Dawn Clark",
-      "url": "https://substack.com/@stephaniedawnclark",
-      "boosts_dropped": 6,
-      "current_streak": 6
-    },
-    {
-      "name": "Amit Sharma (Health & Business)",
-      "url": "https://substack.com/@itsamitsharma",
-      "boosts_dropped": 5,
-      "current_streak": 5
-    },
-    {
-      "name": "Bryan Murray",
-      "url": "https://substack.com/@chooseacp",
-      "boosts_dropped": 5,
-      "current_streak": 5
-    },
-    {
-      "name": "Kimberly",
-      "url": "https://substack.com/@keepcommandcarryon",
-      "boosts_dropped": 5,
-      "current_streak": 5
-    },
-    {
-      "name": "Pascal Thibodeau",
-      "url": "https://substack.com/@pascalwrites",
-      "boosts_dropped": 5,
-      "current_streak": 5
-    },
-    {
-      "name": "3 Questions Deep",
-      "url": "https://substack.com/@3questionsdeep",
-      "boosts_dropped": 5,
-      "current_streak": 1
-    },
-    {
-      "name": "Kylene Toney",
-      "url": "https://substack.com/@kylenetoney",
-      "boosts_dropped": 5,
-      "current_streak": 1
-    },
-    {
-      "name": "Peter Floer",
-      "url": "https://substack.com/@peterfloer",
-      "boosts_dropped": 5,
-      "current_streak": 1
-    },
-    {
-      "name": "Steve Miska",
-      "url": "https://substack.com/@wranglingandwriting",
-      "boosts_dropped": 5,
-      "current_streak": 1
-    },
-    {
-      "name": "Cate Burnett Fierbaugh ACC",
-      "url": "https://substack.com/@cateburnettfierbaugh",
-      "boosts_dropped": 5,
       "current_streak": 0
+    },
+    {
+      "name": "Andrew Thompson",
+      "url": "https://substack.com/@andrewdthompson11",
+      "boosts_dropped": 5,
+      "current_streak": 5
+    },
+    {
+      "name": "Bill Clarke at Unlikely Things",
+      "url": "https://substack.com/@billclarke",
+      "boosts_dropped": 5,
+      "current_streak": 5
+    },
+    {
+      "name": "Gaia F. Girus-Nowoczyn",
+      "url": "https://substack.com/@empoweredbygaia",
+      "boosts_dropped": 5,
+      "current_streak": 1
+    },
+    {
+      "name": "Paul Robinson",
+      "url": "https://substack.com/@paulrobinsonlife",
+      "boosts_dropped": 5,
+      "current_streak": 1
+    },
+    {
+      "name": "Ryan Furlong",
+      "url": "https://substack.com/@ryanfurlong",
+      "boosts_dropped": 5,
+      "current_streak": 1
     },
     {
       "name": "Zacharie Edwards",
@@ -542,34 +608,58 @@
       "current_streak": 0
     },
     {
-      "name": "Andrew Thompson",
-      "url": "https://substack.com/@andrewdthompson11",
+      "name": "Andre Crane",
+      "url": "https://substack.com/@andrecrane",
       "boosts_dropped": 4,
       "current_streak": 4
     },
     {
-      "name": "Bill Clarke at Unlikely Things",
-      "url": "https://substack.com/@billclarke",
+      "name": "Brand Perception Studio",
+      "url": "https://substack.com/@brandperceptionstudio",
       "boosts_dropped": 4,
       "current_streak": 4
     },
     {
-      "name": "Julie (Taken as Read)",
-      "url": "https://substack.com/@takenasread",
+      "name": "Jules Glanzer",
+      "url": "https://substack.com/@inhisstepsinmyshoes",
+      "boosts_dropped": 4,
+      "current_streak": 4
+    },
+    {
+      "name": "Todd McKeever",
+      "url": "https://substack.com/@toddmckeever1",
       "boosts_dropped": 4,
       "current_streak": 3
     },
     {
-      "name": "Jen Dean",
-      "url": "https://substack.com/@aandecollective",
+      "name": "Bri Leiðarljós",
+      "url": "https://substack.com/@heartbeatsharborswildheartbeat",
+      "boosts_dropped": 4,
+      "current_streak": 2
+    },
+    {
+      "name": "Samantha (Strategic Friction)",
+      "url": "https://substack.com/@strategicfrictionadvisory",
+      "boosts_dropped": 4,
+      "current_streak": 2
+    },
+    {
+      "name": "Chintan NP Sheth ►",
+      "url": "https://substack.com/@chintannpsheth",
       "boosts_dropped": 4,
       "current_streak": 1
     },
     {
-      "name": "Gaia F. Girus-Nowoczyn",
-      "url": "https://substack.com/@empoweredbygaia",
+      "name": "Hideaki Kodama",
+      "url": "https://substack.com/@hideakikodamajp",
       "boosts_dropped": 4,
-      "current_streak": 0
+      "current_streak": 1
+    },
+    {
+      "name": "Kristal Buster (FIXIT with K)",
+      "url": "https://substack.com/@kristalbuster",
+      "boosts_dropped": 4,
+      "current_streak": 1
     },
     {
       "name": "Gretchen Dildine",
@@ -578,62 +668,56 @@
       "current_streak": 0
     },
     {
-      "name": "Paul Robinson",
-      "url": "https://substack.com/@paulrobinsonlife",
+      "name": "Jen Dean",
+      "url": "https://substack.com/@aandecollective",
       "boosts_dropped": 4,
       "current_streak": 0
     },
     {
-      "name": "Ryan Furlong",
-      "url": "https://substack.com/@ryanfurlong",
+      "name": "Julie (Taken as Read)",
+      "url": "https://substack.com/@takenasread",
       "boosts_dropped": 4,
       "current_streak": 0
     },
     {
-      "name": "Andre Crane",
-      "url": "https://substack.com/@andrecrane",
+      "name": "Amanda Brandon",
+      "url": "https://substack.com/@theknownleader",
       "boosts_dropped": 3,
       "current_streak": 3
     },
     {
-      "name": "Brand Perception Studio",
-      "url": "https://substack.com/@brandperceptionstudio",
+      "name": "Dr. Hui  | The Prevention Edge",
+      "url": "https://substack.com/@huizukauskas",
       "boosts_dropped": 3,
       "current_streak": 3
     },
     {
-      "name": "Jules Glanzer",
-      "url": "https://substack.com/@inhisstepsinmyshoes",
+      "name": "Mahelet G. Fikru",
+      "url": "https://substack.com/@maheletgfikru",
       "boosts_dropped": 3,
-      "current_streak": 3
+      "current_streak": 1
     },
     {
-      "name": "Todd McKeever",
-      "url": "https://substack.com/@toddmckeever1",
+      "name": "Natascha M.",
+      "url": "https://substack.com/@confidentverbalist",
       "boosts_dropped": 3,
-      "current_streak": 2
+      "current_streak": 1
+    },
+    {
+      "name": "Natasha Vondracek",
+      "url": "https://substack.com/@natashavondracek",
+      "boosts_dropped": 3,
+      "current_streak": 1
+    },
+    {
+      "name": "Startup Grind Berlin",
+      "url": "https://substack.com/@startupgrindberlin",
+      "boosts_dropped": 3,
+      "current_streak": 1
     },
     {
       "name": "Azubogu Favour",
       "url": "https://substack.com/@favouritechidera",
-      "boosts_dropped": 3,
-      "current_streak": 1
-    },
-    {
-      "name": "Bri Leiðarljós",
-      "url": "https://substack.com/@heartbeatsharborswildheartbeat",
-      "boosts_dropped": 3,
-      "current_streak": 1
-    },
-    {
-      "name": "Samantha (Strategic Friction)",
-      "url": "https://substack.com/@strategicfrictionadvisory",
-      "boosts_dropped": 3,
-      "current_streak": 1
-    },
-    {
-      "name": "Chintan NP Sheth ►",
-      "url": "https://substack.com/@chintannpsheth",
       "boosts_dropped": 3,
       "current_streak": 0
     },
@@ -644,40 +728,40 @@
       "current_streak": 0
     },
     {
-      "name": "Hideaki Kodama",
-      "url": "https://substack.com/@hideakikodamajp",
-      "boosts_dropped": 3,
-      "current_streak": 0
-    },
-    {
       "name": "Ivan Getov",
       "url": "https://substack.com/@getov",
       "boosts_dropped": 3,
       "current_streak": 0
     },
     {
-      "name": "Kristal Buster (FIXIT with K)",
-      "url": "https://substack.com/@kristalbuster",
-      "boosts_dropped": 3,
-      "current_streak": 0
-    },
-    {
-      "name": "Amanda Brandon",
-      "url": "https://substack.com/@theknownleader",
+      "name": "Antrell Rainey MBA",
+      "url": "https://substack.com/@antrellrainey",
       "boosts_dropped": 2,
       "current_streak": 2
     },
     {
-      "name": "Dr. Hui  | The Prevention Edge",
-      "url": "https://substack.com/@huizukauskas",
+      "name": "My View from Inside by Odile",
+      "url": "https://substack.com/@myviewfrominside1",
       "boosts_dropped": 2,
       "current_streak": 2
     },
     {
-      "name": "Sharon Hull",
-      "url": "https://substack.com/@sharonhull",
+      "name": "Petra Benes",
+      "url": "https://substack.com/@petrabenes",
       "boosts_dropped": 2,
       "current_streak": 2
+    },
+    {
+      "name": "Ryan Stemen",
+      "url": "https://substack.com/@ryanstemen",
+      "boosts_dropped": 2,
+      "current_streak": 2
+    },
+    {
+      "name": "Amanda Wallman",
+      "url": "https://substack.com/@amandawallman",
+      "boosts_dropped": 2,
+      "current_streak": 1
     },
     {
       "name": "Ben Newbury",
@@ -704,70 +788,58 @@
       "current_streak": 0
     },
     {
-      "name": "Mahelet G. Fikru",
-      "url": "https://substack.com/@maheletgfikru",
-      "boosts_dropped": 2,
-      "current_streak": 0
-    },
-    {
-      "name": "Natascha M.",
-      "url": "https://substack.com/@confidentverbalist",
-      "boosts_dropped": 2,
-      "current_streak": 0
-    },
-    {
-      "name": "Natasha Vondracek",
-      "url": "https://substack.com/@natashavondracek",
-      "boosts_dropped": 2,
-      "current_streak": 0
-    },
-    {
       "name": "Philippe Turrian",
       "url": "https://substack.com/@philippeturrian",
       "boosts_dropped": 2,
       "current_streak": 0
     },
     {
-      "name": "Startup Grind Berlin",
-      "url": "https://substack.com/@startupgrindberlin",
+      "name": "Sharon Hull",
+      "url": "https://substack.com/@sharonhull",
       "boosts_dropped": 2,
       "current_streak": 0
     },
     {
-      "name": "Antrell Rainey MBA",
-      "url": "https://substack.com/@antrellrainey",
+      "name": "Andrew Auld♾️",
+      "url": "https://substack.com/@andrewauld",
       "boosts_dropped": 1,
       "current_streak": 1
     },
     {
-      "name": "Kelvin Kipkoech",
-      "url": "https://substack.com/@kelvinkipkoech",
+      "name": "Chad Bösl",
+      "url": "https://substack.com/@chadbosl",
       "boosts_dropped": 1,
       "current_streak": 1
     },
     {
-      "name": "My View from Inside by Odile",
-      "url": "https://substack.com/@myviewfrominside1",
+      "name": "Dean M. Watzman",
+      "url": "https://substack.com/@deanmwatzman",
       "boosts_dropped": 1,
       "current_streak": 1
     },
     {
-      "name": "Petra Benes",
-      "url": "https://substack.com/@petrabenes",
+      "name": "Kelly Claiborne",
+      "url": "https://substack.com/@kellyclaibs",
       "boosts_dropped": 1,
       "current_streak": 1
     },
     {
-      "name": "Ryan Stemen",
-      "url": "https://substack.com/@ryanstemen",
+      "name": "Leah Stockley",
+      "url": "https://substack.com/@leahstockley",
       "boosts_dropped": 1,
       "current_streak": 1
     },
     {
-      "name": "Amanda Wallman",
-      "url": "https://substack.com/@amandawallman",
+      "name": "Surya Ganduri",
+      "url": "https://substack.com/@suryaganduri",
       "boosts_dropped": 1,
-      "current_streak": 0
+      "current_streak": 1
+    },
+    {
+      "name": "TK   The Development Journal",
+      "url": "https://substack.com/@tkrok",
+      "boosts_dropped": 1,
+      "current_streak": 1
     },
     {
       "name": "Christopher Stafford",
@@ -778,6 +850,12 @@
     {
       "name": "Doreen Jokerst EdD",
       "url": "https://substack.com/@doreenjokerst",
+      "boosts_dropped": 1,
+      "current_streak": 0
+    },
+    {
+      "name": "Kelvin Kipkoech",
+      "url": "https://substack.com/@kelvinkipkoech",
       "boosts_dropped": 1,
       "current_streak": 0
     },
@@ -836,11 +914,18 @@
       "writers_showed_up": 42,
       "notes": 43,
       "member_replies_per_note": 6.9
+    },
+    {
+      "date": "2026-12-01",
+      "label": "Tue Dec 1",
+      "writers_showed_up": 54,
+      "notes": 55,
+      "member_replies_per_note": 8.2
     }
   ],
   "badges_week": {
-    "label": "Week of Nov 23",
-    "read": "final",
+    "label": "Week of Nov 30",
+    "read": "early",
     "rules": {
       "generous": "Commented on, or restacked with a comment, 5 or more members' Notes at a boost this week",
       "most_generous": "Commented on, or restacked with a comment, 10 or more members' Notes at a boost this week",
@@ -850,43 +935,85 @@
       "streak_gold": "24 boosts in a row"
     },
     "counts": {
-      "most_generous": 8,
+      "most_generous": 14,
       "generous": 12,
-      "welcome_crew": 3,
-      "streak_bronze": 17,
+      "welcome_crew": 6,
+      "streak_bronze": 18,
       "streak_silver": 0,
       "streak_gold": 0
     },
     "members": [
       {
-        "name": "Andrew Thompson",
-        "url": "https://substack.com/@andrewdthompson11",
+        "name": "Pascal Thibodeau",
+        "url": "https://substack.com/@pascalwrites",
         "badges": [
           "most_generous",
           "welcome_crew",
           "streak_bronze"
         ],
-        "best_boost_comments": 11,
-        "best_boost_notes_engaged": 11,
-        "restacks_with_comment_this_week": 0,
-        "first_timers_welcomed": 2,
-        "boosts_dropped_this_week": 1,
-        "current_streak": 4
-      },
-      {
-        "name": "Melanie Wild-Schleiffelder",
-        "url": "https://substack.com/@mynuways",
-        "badges": [
-          "most_generous",
-          "welcome_crew",
-          "streak_bronze"
-        ],
-        "best_boost_comments": 17,
-        "best_boost_notes_engaged": 17,
+        "best_boost_comments": 15,
+        "best_boost_notes_engaged": 15,
         "restacks_with_comment_this_week": 0,
         "first_timers_welcomed": 2,
         "boosts_dropped_this_week": 1,
         "current_streak": 6
+      },
+      {
+        "name": "Ralitsa Bakoeva",
+        "url": "https://substack.com/@ralitsabakoeva",
+        "badges": [
+          "generous",
+          "welcome_crew",
+          "streak_bronze"
+        ],
+        "best_boost_comments": 8,
+        "best_boost_notes_engaged": 8,
+        "restacks_with_comment_this_week": 0,
+        "first_timers_welcomed": 2,
+        "boosts_dropped_this_week": 1,
+        "current_streak": 7
+      },
+      {
+        "name": "Andrew Auld♾️",
+        "url": "https://substack.com/@andrewauld",
+        "badges": [
+          "most_generous",
+          "welcome_crew"
+        ],
+        "best_boost_comments": 42,
+        "best_boost_notes_engaged": 42,
+        "restacks_with_comment_this_week": 0,
+        "first_timers_welcomed": 3,
+        "boosts_dropped_this_week": 1,
+        "current_streak": 1
+      },
+      {
+        "name": "Andrew D Thompson",
+        "url": "https://substack.com/@andrewdthompson",
+        "badges": [
+          "most_generous",
+          "streak_bronze"
+        ],
+        "best_boost_comments": 16,
+        "best_boost_notes_engaged": 16,
+        "restacks_with_comment_this_week": 0,
+        "first_timers_welcomed": 1,
+        "boosts_dropped_this_week": 1,
+        "current_streak": 7
+      },
+      {
+        "name": "Bill Clarke at Unlikely Things",
+        "url": "https://substack.com/@billclarke",
+        "badges": [
+          "most_generous",
+          "streak_bronze"
+        ],
+        "best_boost_comments": 12,
+        "best_boost_notes_engaged": 13,
+        "restacks_with_comment_this_week": 1,
+        "first_timers_welcomed": 1,
+        "boosts_dropped_this_week": 1,
+        "current_streak": 5
       },
       {
         "name": "Bonnie Sheldon",
@@ -895,12 +1022,12 @@
           "most_generous",
           "streak_bronze"
         ],
-        "best_boost_comments": 15,
-        "best_boost_notes_engaged": 15,
+        "best_boost_comments": 21,
+        "best_boost_notes_engaged": 21,
         "restacks_with_comment_this_week": 0,
-        "first_timers_welcomed": 0,
+        "first_timers_welcomed": 1,
         "boosts_dropped_this_week": 1,
-        "current_streak": 6
+        "current_streak": 7
       },
       {
         "name": "Bryan Murray",
@@ -909,26 +1036,68 @@
           "most_generous",
           "streak_bronze"
         ],
-        "best_boost_comments": 19,
-        "best_boost_notes_engaged": 19,
-        "restacks_with_comment_this_week": 1,
+        "best_boost_comments": 14,
+        "best_boost_notes_engaged": 14,
+        "restacks_with_comment_this_week": 0,
         "first_timers_welcomed": 1,
         "boosts_dropped_this_week": 1,
-        "current_streak": 5
+        "current_streak": 6
       },
       {
-        "name": "Marijana Jarc",
-        "url": "https://substack.com/@marijanajarc",
+        "name": "Dean M. Watzman",
+        "url": "https://substack.com/@deanmwatzman",
+        "badges": [
+          "most_generous",
+          "welcome_crew"
+        ],
+        "best_boost_comments": 25,
+        "best_boost_notes_engaged": 25,
+        "restacks_with_comment_this_week": 0,
+        "first_timers_welcomed": 2,
+        "boosts_dropped_this_week": 1,
+        "current_streak": 1
+      },
+      {
+        "name": "Jules Glanzer",
+        "url": "https://substack.com/@inhisstepsinmyshoes",
         "badges": [
           "most_generous",
           "streak_bronze"
         ],
         "best_boost_comments": 13,
-        "best_boost_notes_engaged": 14,
-        "restacks_with_comment_this_week": 1,
+        "best_boost_notes_engaged": 13,
+        "restacks_with_comment_this_week": 0,
+        "first_timers_welcomed": 0,
+        "boosts_dropped_this_week": 1,
+        "current_streak": 4
+      },
+      {
+        "name": "Natasha Vondracek",
+        "url": "https://substack.com/@natashavondracek",
+        "badges": [
+          "most_generous",
+          "welcome_crew"
+        ],
+        "best_boost_comments": 31,
+        "best_boost_notes_engaged": 31,
+        "restacks_with_comment_this_week": 0,
+        "first_timers_welcomed": 2,
+        "boosts_dropped_this_week": 1,
+        "current_streak": 1
+      },
+      {
+        "name": "Stephanie Dawn Clark",
+        "url": "https://substack.com/@stephaniedawnclark",
+        "badges": [
+          "most_generous",
+          "streak_bronze"
+        ],
+        "best_boost_comments": 10,
+        "best_boost_notes_engaged": 10,
+        "restacks_with_comment_this_week": 0,
         "first_timers_welcomed": 1,
         "boosts_dropped_this_week": 1,
-        "current_streak": 6
+        "current_streak": 7
       },
       {
         "name": "Aaron Khoo",
@@ -937,12 +1106,12 @@
           "generous",
           "streak_bronze"
         ],
-        "best_boost_comments": 8,
-        "best_boost_notes_engaged": 9,
-        "restacks_with_comment_this_week": 1,
-        "first_timers_welcomed": 0,
+        "best_boost_comments": 7,
+        "best_boost_notes_engaged": 7,
+        "restacks_with_comment_this_week": 0,
+        "first_timers_welcomed": 1,
         "boosts_dropped_this_week": 1,
-        "current_streak": 6
+        "current_streak": 7
       },
       {
         "name": "Amit Sharma (Health & Business)",
@@ -951,24 +1120,10 @@
           "generous",
           "streak_bronze"
         ],
-        "best_boost_comments": 5,
-        "best_boost_notes_engaged": 5,
+        "best_boost_comments": 7,
+        "best_boost_notes_engaged": 7,
         "restacks_with_comment_this_week": 0,
-        "first_timers_welcomed": 0,
-        "boosts_dropped_this_week": 1,
-        "current_streak": 5
-      },
-      {
-        "name": "Andrew D Thompson",
-        "url": "https://substack.com/@andrewdthompson",
-        "badges": [
-          "generous",
-          "streak_bronze"
-        ],
-        "best_boost_comments": 6,
-        "best_boost_notes_engaged": 6,
-        "restacks_with_comment_this_week": 0,
-        "first_timers_welcomed": 0,
+        "first_timers_welcomed": 1,
         "boosts_dropped_this_week": 1,
         "current_streak": 6
       },
@@ -979,54 +1134,26 @@
           "generous",
           "welcome_crew"
         ],
-        "best_boost_comments": 6,
-        "best_boost_notes_engaged": 6,
+        "best_boost_comments": 7,
+        "best_boost_notes_engaged": 7,
         "restacks_with_comment_this_week": 3,
-        "first_timers_welcomed": 3,
+        "first_timers_welcomed": 2,
         "boosts_dropped_this_week": 1,
-        "current_streak": 1
+        "current_streak": 2
       },
       {
-        "name": "Pascal Thibodeau",
-        "url": "https://substack.com/@pascalwrites",
+        "name": "David Roy",
+        "url": "https://substack.com/@davidroy25",
         "badges": [
           "generous",
           "streak_bronze"
         ],
-        "best_boost_comments": 6,
-        "best_boost_notes_engaged": 6,
-        "restacks_with_comment_this_week": 0,
-        "first_timers_welcomed": 0,
-        "boosts_dropped_this_week": 1,
-        "current_streak": 5
-      },
-      {
-        "name": "Ralitsa Bakoeva",
-        "url": "https://substack.com/@ralitsabakoeva",
-        "badges": [
-          "generous",
-          "streak_bronze"
-        ],
-        "best_boost_comments": 5,
-        "best_boost_notes_engaged": 5,
-        "restacks_with_comment_this_week": 0,
-        "first_timers_welcomed": 0,
-        "boosts_dropped_this_week": 1,
-        "current_streak": 6
-      },
-      {
-        "name": "Stephanie Dawn Clark",
-        "url": "https://substack.com/@stephaniedawnclark",
-        "badges": [
-          "generous",
-          "streak_bronze"
-        ],
-        "best_boost_comments": 9,
+        "best_boost_comments": 8,
         "best_boost_notes_engaged": 9,
-        "restacks_with_comment_this_week": 0,
-        "first_timers_welcomed": 0,
+        "restacks_with_comment_this_week": 1,
+        "first_timers_welcomed": 1,
         "boosts_dropped_this_week": 1,
-        "current_streak": 6
+        "current_streak": 7
       },
       {
         "name": "3 Questions Deep",
@@ -1034,25 +1161,25 @@
         "badges": [
           "most_generous"
         ],
-        "best_boost_comments": 18,
-        "best_boost_notes_engaged": 21,
-        "restacks_with_comment_this_week": 13,
-        "first_timers_welcomed": 0,
+        "best_boost_comments": 12,
+        "best_boost_notes_engaged": 13,
+        "restacks_with_comment_this_week": 5,
+        "first_timers_welcomed": 1,
         "boosts_dropped_this_week": 1,
-        "current_streak": 1
+        "current_streak": 2
       },
       {
-        "name": "Julie (Taken as Read)",
-        "url": "https://substack.com/@takenasread",
+        "name": "Paul Robinson",
+        "url": "https://substack.com/@paulrobinsonlife",
         "badges": [
           "most_generous"
         ],
-        "best_boost_comments": 15,
-        "best_boost_notes_engaged": 15,
-        "restacks_with_comment_this_week": 0,
-        "first_timers_welcomed": 0,
+        "best_boost_comments": 13,
+        "best_boost_notes_engaged": 13,
+        "restacks_with_comment_this_week": 4,
+        "first_timers_welcomed": 1,
         "boosts_dropped_this_week": 1,
-        "current_streak": 3
+        "current_streak": 1
       },
       {
         "name": "Peter Floer",
@@ -1060,10 +1187,23 @@
         "badges": [
           "most_generous"
         ],
-        "best_boost_comments": 16,
-        "best_boost_notes_engaged": 16,
+        "best_boost_comments": 13,
+        "best_boost_notes_engaged": 13,
         "restacks_with_comment_this_week": 0,
         "first_timers_welcomed": 0,
+        "boosts_dropped_this_week": 1,
+        "current_streak": 2
+      },
+      {
+        "name": "Ryan Furlong",
+        "url": "https://substack.com/@ryanfurlong",
+        "badges": [
+          "most_generous"
+        ],
+        "best_boost_comments": 15,
+        "best_boost_notes_engaged": 15,
+        "restacks_with_comment_this_week": 0,
+        "first_timers_welcomed": 1,
         "boosts_dropped_this_week": 1,
         "current_streak": 1
       },
@@ -1076,52 +1216,26 @@
         "best_boost_comments": 5,
         "best_boost_notes_engaged": 5,
         "restacks_with_comment_this_week": 0,
-        "first_timers_welcomed": 1,
-        "boosts_dropped_this_week": 1,
-        "current_streak": 2
-      },
-      {
-        "name": "Jen Dean",
-        "url": "https://substack.com/@aandecollective",
-        "badges": [
-          "generous"
-        ],
-        "best_boost_comments": 8,
-        "best_boost_notes_engaged": 8,
-        "restacks_with_comment_this_week": 0,
-        "first_timers_welcomed": 0,
-        "boosts_dropped_this_week": 1,
-        "current_streak": 1
-      },
-      {
-        "name": "Jules Glanzer",
-        "url": "https://substack.com/@inhisstepsinmyshoes",
-        "badges": [
-          "generous"
-        ],
-        "best_boost_comments": 7,
-        "best_boost_notes_engaged": 7,
-        "restacks_with_comment_this_week": 0,
         "first_timers_welcomed": 0,
         "boosts_dropped_this_week": 1,
         "current_streak": 3
       },
       {
-        "name": "Petra Benes",
-        "url": "https://substack.com/@petrabenes",
+        "name": "Amanda Wallman",
+        "url": "https://substack.com/@amandawallman",
         "badges": [
           "generous"
         ],
-        "best_boost_comments": 3,
-        "best_boost_notes_engaged": 6,
-        "restacks_with_comment_this_week": 3,
+        "best_boost_comments": 5,
+        "best_boost_notes_engaged": 5,
+        "restacks_with_comment_this_week": 0,
         "first_timers_welcomed": 1,
         "boosts_dropped_this_week": 1,
         "current_streak": 1
       },
       {
-        "name": "Samantha (Strategic Friction)",
-        "url": "https://substack.com/@strategicfrictionadvisory",
+        "name": "Cate Burnett Fierbaugh ACC",
+        "url": "https://substack.com/@cateburnettfierbaugh",
         "badges": [
           "generous"
         ],
@@ -1133,15 +1247,93 @@
         "current_streak": 1
       },
       {
-        "name": "Bill Clarke at Unlikely Things",
-        "url": "https://substack.com/@billclarke",
+        "name": "Kelly Claiborne",
+        "url": "https://substack.com/@kellyclaibs",
+        "badges": [
+          "generous"
+        ],
+        "best_boost_comments": 6,
+        "best_boost_notes_engaged": 6,
+        "restacks_with_comment_this_week": 0,
+        "first_timers_welcomed": 0,
+        "boosts_dropped_this_week": 1,
+        "current_streak": 1
+      },
+      {
+        "name": "Natascha M.",
+        "url": "https://substack.com/@confidentverbalist",
+        "badges": [
+          "generous"
+        ],
+        "best_boost_comments": 6,
+        "best_boost_notes_engaged": 6,
+        "restacks_with_comment_this_week": 2,
+        "first_timers_welcomed": 1,
+        "boosts_dropped_this_week": 1,
+        "current_streak": 1
+      },
+      {
+        "name": "Steve Miska",
+        "url": "https://substack.com/@wranglingandwriting",
+        "badges": [
+          "generous"
+        ],
+        "best_boost_comments": 6,
+        "best_boost_notes_engaged": 6,
+        "restacks_with_comment_this_week": 0,
+        "first_timers_welcomed": 1,
+        "boosts_dropped_this_week": 1,
+        "current_streak": 2
+      },
+      {
+        "name": "Todd McKeever",
+        "url": "https://substack.com/@toddmckeever1",
+        "badges": [
+          "generous"
+        ],
+        "best_boost_comments": 7,
+        "best_boost_notes_engaged": 7,
+        "restacks_with_comment_this_week": 0,
+        "first_timers_welcomed": 0,
+        "boosts_dropped_this_week": 1,
+        "current_streak": 3
+      },
+      {
+        "name": "Andre Crane",
+        "url": "https://substack.com/@andrecrane",
         "badges": [
           "streak_bronze"
         ],
-        "best_boost_comments": 3,
-        "best_boost_notes_engaged": 3,
+        "best_boost_comments": 0,
+        "best_boost_notes_engaged": 0,
         "restacks_with_comment_this_week": 0,
-        "first_timers_welcomed": 1,
+        "first_timers_welcomed": 0,
+        "boosts_dropped_this_week": 1,
+        "current_streak": 4
+      },
+      {
+        "name": "Andrew Thompson",
+        "url": "https://substack.com/@andrewdthompson11",
+        "badges": [
+          "streak_bronze"
+        ],
+        "best_boost_comments": 0,
+        "best_boost_notes_engaged": 0,
+        "restacks_with_comment_this_week": 0,
+        "first_timers_welcomed": 0,
+        "boosts_dropped_this_week": 1,
+        "current_streak": 5
+      },
+      {
+        "name": "Brand Perception Studio",
+        "url": "https://substack.com/@brandperceptionstudio",
+        "badges": [
+          "streak_bronze"
+        ],
+        "best_boost_comments": 2,
+        "best_boost_notes_engaged": 2,
+        "restacks_with_comment_this_week": 0,
+        "first_timers_welcomed": 0,
         "boosts_dropped_this_week": 1,
         "current_streak": 4
       },
@@ -1151,38 +1343,25 @@
         "badges": [
           "streak_bronze"
         ],
-        "best_boost_comments": 2,
-        "best_boost_notes_engaged": 4,
-        "restacks_with_comment_this_week": 2,
+        "best_boost_comments": 0,
+        "best_boost_notes_engaged": 0,
+        "restacks_with_comment_this_week": 0,
         "first_timers_welcomed": 0,
         "boosts_dropped_this_week": 1,
-        "current_streak": 6
+        "current_streak": 7
       },
       {
         "name": "Dan McKeown",
-        "url": "https://substack.com/@danmckeownoig",
+        "url": "https://substack.com/@danmckeownoi",
         "badges": [
           "streak_bronze"
         ],
         "best_boost_comments": 3,
         "best_boost_notes_engaged": 3,
-        "restacks_with_comment_this_week": 1,
-        "first_timers_welcomed": 0,
-        "boosts_dropped_this_week": 1,
-        "current_streak": 6
-      },
-      {
-        "name": "David Roy",
-        "url": "https://substack.com/@davidroy25",
-        "badges": [
-          "streak_bronze"
-        ],
-        "best_boost_comments": 4,
-        "best_boost_notes_engaged": 4,
         "restacks_with_comment_this_week": 0,
-        "first_timers_welcomed": 0,
+        "first_timers_welcomed": 1,
         "boosts_dropped_this_week": 1,
-        "current_streak": 6
+        "current_streak": 7
       },
       {
         "name": "Kimberly",
@@ -1195,7 +1374,7 @@
         "restacks_with_comment_this_week": 0,
         "first_timers_welcomed": 0,
         "boosts_dropped_this_week": 1,
-        "current_streak": 5
+        "current_streak": 6
       },
       {
         "name": "KJ Green (Solo Star)",
@@ -1205,36 +1384,71 @@
         ],
         "best_boost_comments": 2,
         "best_boost_notes_engaged": 2,
-        "restacks_with_comment_this_week": 1,
+        "restacks_with_comment_this_week": 0,
         "first_timers_welcomed": 0,
         "boosts_dropped_this_week": 1,
-        "current_streak": 6
+        "current_streak": 7
       }
     ]
   },
   "new_members_week": {
-    "label": "Week of Nov 23",
+    "label": "Week of Nov 30",
     "members": [
       {
-        "name": "Antrell Rainey MBA",
-        "url": "https://substack.com/@antrellrainey"
+        "name": "Andrew Auld♾️",
+        "url": "https://substack.com/@andrewauld"
       },
       {
-        "name": "Kelvin Kipkoech",
-        "url": "https://substack.com/@kelvinkipkoech"
+        "name": "Chad Bösl",
+        "url": "https://substack.com/@chadbosl"
       },
       {
-        "name": "My View from Inside by Odile",
-        "url": "https://substack.com/@myviewfrominside1"
+        "name": "Dean M. Watzman",
+        "url": "https://substack.com/@deanmwatzman"
       },
       {
-        "name": "Petra Benes",
-        "url": "https://substack.com/@petrabenes"
+        "name": "Kelly Claiborne",
+        "url": "https://substack.com/@kellyclaibs"
       },
       {
-        "name": "Ryan Stemen",
-        "url": "https://substack.com/@ryanstemen"
+        "name": "Leah Stockley",
+        "url": "https://substack.com/@leahstockley"
+      },
+      {
+        "name": "Surya Ganduri",
+        "url": "https://substack.com/@suryaganduri"
+      },
+      {
+        "name": "TK   The Development Journal",
+        "url": "https://substack.com/@tkrok"
       }
     ]
-  }
+  },
+  "coaches": [
+    {
+      "name": "Derek Wilder",
+      "url": "https://substack.com/@butterflyboardroom",
+      "role": "host"
+    },
+    {
+      "name": "Deren Wilder",
+      "url": "https://substack.com/@5degrees",
+      "role": "coach"
+    },
+    {
+      "name": "Stephanie Caprini Houser",
+      "url": "https://substack.com/@lastbitepublishing",
+      "role": "coach"
+    },
+    {
+      "name": "Stephanie Wycoff",
+      "url": "https://substack.com/@leadwyse",
+      "role": "coach"
+    },
+    {
+      "name": "William J. Maggio",
+      "url": "https://substack.com/@williamjmaggio",
+      "role": "coach"
+    }
+  ]
 }
