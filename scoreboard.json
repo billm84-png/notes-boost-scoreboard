@@ -1,10 +1,10 @@
 {
-  "updated_utc": "2026-12-23T05:43:11Z",
+  "updated_utc": "2026-12-25T05:33:45Z",
   "source": "Leadership Notes Boost threads, Butterfly Boardroom",
   "latest_boost": {
     "date": "2026-12-22",
-    "label": "Tue Dec 22 (early read)",
-    "read": "early"
+    "label": "Tue Dec 22",
+    "read": "final"
   },
   "week": {
     "label": "Week of Dec 21",
@@ -13,22 +13,22 @@
     "boosts": [
       "Tue Dec 22"
     ],
-    "read": "early"
+    "read": "final"
   },
   "room": {
-    "subscribers": 28328,
-    "followers": 64058,
+    "subscribers": 28525,
+    "followers": 64574,
     "writers": 118,
-    "median_subscribers": 108,
+    "median_subscribers": 109,
     "writers_showed_up": 67,
     "first_timers": 18,
-    "member_replies_per_note": 10.5
+    "member_replies_per_note": 11.1
   },
   "room_reach": {
-    "subscribers": 32702,
-    "followers": 75620,
-    "members_counted": 143,
-    "room_members": 167,
+    "subscribers": 33149,
+    "followers": 76664,
+    "members_counted": 145,
+    "room_members": 169,
     "hidden_subscriber_counts": 11,
     "median_subscribers": 101
   },
@@ -36,35 +36,35 @@
     "label": "Week of Dec 21",
     "writers_showed_up": 67,
     "first_timers": 7,
-    "member_replies_per_note": 10.5,
+    "member_replies_per_note": 11.1,
     "notes": 68,
     "boosts": 1
   },
   "growth": {
     "since": "2026-11-12",
-    "as_of": "2026-12-22",
+    "as_of": "2026-12-24",
     "members_then": 76,
-    "members_now": 143,
+    "members_now": 145,
     "subscribers": {
       "start": 15630,
-      "now": 32702,
-      "change": 17072,
-      "from_members_growing": 2722,
-      "from_new_members": 14350
+      "now": 33149,
+      "change": 17519,
+      "from_members_growing": 2850,
+      "from_new_members": 14669
     },
     "followers": {
       "start": 30861,
-      "now": 75620,
-      "change": 44759,
-      "from_members_growing": 7476,
-      "from_new_members": 37283
+      "now": 76664,
+      "change": 45803,
+      "from_members_growing": 7835,
+      "from_new_members": 37968
     }
   },
   "playbook": {
-    "early_replies": 12.5,
-    "late_replies": 5.4,
-    "text_only_replies": 11.7,
-    "with_image_replies": 5.5
+    "early_replies": 12.8,
+    "late_replies": 6.8,
+    "text_only_replies": 12.3,
+    "with_image_replies": 5.9
   },
   "leaderboards": {
     "most_generous": [
@@ -102,33 +102,33 @@
     "best_conversation": [
       {
         "rank": 1,
+        "name": "Tina Loc",
+        "value": 23,
+        "url": "https://substack.com/@tinaloc/note/c-418443515"
+      },
+      {
+        "rank": 2,
         "name": "Dan McKeown",
         "value": 22,
         "url": "https://substack.com/@danmckeownoi/note/c-416898576"
       },
       {
-        "rank": 2,
-        "name": "Tina Loc",
+        "rank": 3,
+        "name": "Philip Sturm",
         "value": 21,
-        "url": "https://substack.com/@tinaloc/note/c-418443515"
+        "url": "https://substack.com/@philipsturm/note/c-419297761"
       },
       {
-        "rank": 3,
+        "rank": 4,
         "name": "Peter Floer",
         "value": 21,
         "url": "https://substack.com/@peterfloer/note/c-415820990"
       },
       {
-        "rank": 4,
-        "name": "Philip Sturm",
-        "value": 20,
-        "url": "https://substack.com/@philipsturm/note/c-419297761"
-      },
-      {
         "rank": 5,
-        "name": "Robert Adams",
+        "name": "Patty Smith",
         "value": 19,
-        "url": "https://substack.com/@robertadamsleader/note/c-406091224"
+        "url": "https://substack.com/@smartceoinsights/note/c-419269340"
       }
     ],
     "welcome_crew": [
@@ -140,27 +140,27 @@
       },
       {
         "rank": 2,
+        "name": "Dean M. Watzman",
+        "value": 13,
+        "url": "https://substack.com/@deanmwatzman"
+      },
+      {
+        "rank": 3,
         "name": "Andrew Auld♾️",
         "value": 13,
         "url": "https://substack.com/@andrewauld"
       },
       {
-        "rank": 3,
+        "rank": 4,
         "name": "Pascal Thibodeau",
         "value": 11,
         "url": "https://substack.com/@pascalwrites"
       },
       {
-        "rank": 4,
+        "rank": 5,
         "name": "3 Questions Deep",
         "value": 8,
         "url": "https://substack.com/@3questionsdeep"
-      },
-      {
-        "rank": 5,
-        "name": "Natasha Vondracek",
-        "value": 6,
-        "url": "https://substack.com/@natashavondracek"
       }
     ],
     "on_a_streak": [
@@ -472,33 +472,33 @@
     "best_conversation": [
       {
         "rank": 1,
+        "name": "Tina Loc",
+        "value": 23,
+        "url": "https://substack.com/@tinaloc/note/c-418443515"
+      },
+      {
+        "rank": 2,
         "name": "Dan McKeown",
         "value": 22,
         "url": "https://substack.com/@danmckeownoi/note/c-416898576"
       },
       {
-        "rank": 2,
-        "name": "Tina Loc",
+        "rank": 3,
+        "name": "Philip Sturm",
         "value": 21,
-        "url": "https://substack.com/@tinaloc/note/c-418443515"
+        "url": "https://substack.com/@philipsturm/note/c-419297761"
       },
       {
-        "rank": 3,
+        "rank": 4,
         "name": "Peter Floer",
         "value": 21,
         "url": "https://substack.com/@peterfloer/note/c-415820990"
       },
       {
-        "rank": 4,
-        "name": "Philip Sturm",
-        "value": 20,
-        "url": "https://substack.com/@philipsturm/note/c-419297761"
-      },
-      {
         "rank": 5,
-        "name": "Robert Adams",
+        "name": "Patty Smith",
         "value": 19,
-        "url": "https://substack.com/@robertadamsleader/note/c-406091224"
+        "url": "https://substack.com/@smartceoinsights/note/c-419269340"
       }
     ],
     "welcome_crew": [
@@ -516,21 +516,21 @@
       },
       {
         "rank": 3,
+        "name": "Dean M. Watzman",
+        "value": 13,
+        "url": "https://substack.com/@deanmwatzman"
+      },
+      {
+        "rank": 4,
         "name": "Pascal Thibodeau",
         "value": 11,
         "url": "https://substack.com/@pascalwrites"
       },
       {
-        "rank": 4,
+        "rank": 5,
         "name": "3 Questions Deep",
         "value": 8,
         "url": "https://substack.com/@3questionsdeep"
-      },
-      {
-        "rank": 5,
-        "name": "Natasha Vondracek",
-        "value": 6,
-        "url": "https://substack.com/@natashavondracek"
       }
     ]
   },
@@ -1298,12 +1298,12 @@
       "label": "Tue Dec 22",
       "writers_showed_up": 67,
       "notes": 68,
-      "member_replies_per_note": 10.5
+      "member_replies_per_note": 11.1
     }
   ],
   "badges_week": {
     "label": "Week of Dec 21",
-    "read": "early",
+    "read": "final",
     "rules": {
       "generous": "Commented on, or restacked with a comment, 5 or more members' Notes at a boost this week",
       "most_generous": "Commented on, or restacked with a comment, 10 or more members' Notes at a boost this week",
@@ -1313,9 +1313,9 @@
       "streak_gold": "24 boosts in a row"
     },
     "counts": {
-      "most_generous": 25,
-      "generous": 13,
-      "welcome_crew": 9,
+      "most_generous": 27,
+      "generous": 15,
+      "welcome_crew": 13,
       "streak_bronze": 26,
       "streak_silver": 7,
       "streak_gold": 0
@@ -1348,6 +1348,21 @@
         "best_boost_notes_engaged": 48,
         "restacks_with_comment_this_week": 0,
         "first_timers_welcomed": 3,
+        "boosts_dropped_this_week": 1,
+        "current_streak": 7
+      },
+      {
+        "name": "Dean M. Watzman",
+        "url": "https://substack.com/@deanmwatzman",
+        "badges": [
+          "most_generous",
+          "welcome_crew",
+          "streak_bronze"
+        ],
+        "best_boost_comments": 19,
+        "best_boost_notes_engaged": 19,
+        "restacks_with_comment_this_week": 0,
+        "first_timers_welcomed": 6,
         "boosts_dropped_this_week": 1,
         "current_streak": 7
       },
@@ -1442,6 +1457,21 @@
         "current_streak": 13
       },
       {
+        "name": "Natasha P. Wilson, PhD",
+        "url": "https://substack.com/@natashapwilsonphd",
+        "badges": [
+          "generous",
+          "welcome_crew",
+          "streak_bronze"
+        ],
+        "best_boost_comments": 8,
+        "best_boost_notes_engaged": 8,
+        "restacks_with_comment_this_week": 0,
+        "first_timers_welcomed": 2,
+        "boosts_dropped_this_week": 1,
+        "current_streak": 6
+      },
+      {
         "name": "Andre Crane",
         "url": "https://substack.com/@andrecrane",
         "badges": [
@@ -1510,6 +1540,20 @@
         "first_timers_welcomed": 0,
         "boosts_dropped_this_week": 1,
         "current_streak": 10
+      },
+      {
+        "name": "KJ Green (Solo Star)",
+        "url": "https://substack.com/@insidesolostar",
+        "badges": [
+          "most_generous",
+          "streak_silver"
+        ],
+        "best_boost_comments": 10,
+        "best_boost_notes_engaged": 10,
+        "restacks_with_comment_this_week": 0,
+        "first_timers_welcomed": 0,
+        "boosts_dropped_this_week": 1,
+        "current_streak": 13
       },
       {
         "name": "Paul Robinson",
@@ -1638,6 +1682,34 @@
         "current_streak": 5
       },
       {
+        "name": "Paul Ybarra",
+        "url": "https://substack.com/@paulybarra",
+        "badges": [
+          "generous",
+          "welcome_crew"
+        ],
+        "best_boost_comments": 7,
+        "best_boost_notes_engaged": 7,
+        "restacks_with_comment_this_week": 0,
+        "first_timers_welcomed": 2,
+        "boosts_dropped_this_week": 1,
+        "current_streak": 1
+      },
+      {
+        "name": "Sarah Ann Ouellette",
+        "url": "https://substack.com/@sarahaouellette",
+        "badges": [
+          "generous",
+          "welcome_crew"
+        ],
+        "best_boost_comments": 6,
+        "best_boost_notes_engaged": 7,
+        "restacks_with_comment_this_week": 1,
+        "first_timers_welcomed": 2,
+        "boosts_dropped_this_week": 1,
+        "current_streak": 2
+      },
+      {
         "name": "Steve Miska",
         "url": "https://substack.com/@wranglingandwriting",
         "badges": [
@@ -1683,8 +1755,8 @@
         "badges": [
           "most_generous"
         ],
-        "best_boost_comments": 12,
-        "best_boost_notes_engaged": 12,
+        "best_boost_comments": 17,
+        "best_boost_notes_engaged": 17,
         "restacks_with_comment_this_week": 0,
         "first_timers_welcomed": 0,
         "boosts_dropped_this_week": 1,
@@ -1748,10 +1820,10 @@
         "badges": [
           "generous"
         ],
-        "best_boost_comments": 4,
-        "best_boost_notes_engaged": 5,
+        "best_boost_comments": 5,
+        "best_boost_notes_engaged": 6,
         "restacks_with_comment_this_week": 1,
-        "first_timers_welcomed": 0,
+        "first_timers_welcomed": 1,
         "boosts_dropped_this_week": 1,
         "current_streak": 1
       },
@@ -1834,19 +1906,6 @@
         "current_streak": 2
       },
       {
-        "name": "Sarah Ann Ouellette",
-        "url": "https://substack.com/@sarahaouellette",
-        "badges": [
-          "generous"
-        ],
-        "best_boost_comments": 5,
-        "best_boost_notes_engaged": 6,
-        "restacks_with_comment_this_week": 1,
-        "first_timers_welcomed": 1,
-        "boosts_dropped_this_week": 1,
-        "current_streak": 2
-      },
-      {
         "name": "Alain Mokbel",
         "url": "https://substack.com/@alainmokbel",
         "badges": [
@@ -1904,34 +1963,8 @@
         "badges": [
           "streak_silver"
         ],
-        "best_boost_comments": 3,
-        "best_boost_notes_engaged": 3,
-        "restacks_with_comment_this_week": 0,
-        "first_timers_welcomed": 0,
-        "boosts_dropped_this_week": 1,
-        "current_streak": 13
-      },
-      {
-        "name": "Dean M. Watzman",
-        "url": "https://substack.com/@deanmwatzman",
-        "badges": [
-          "streak_bronze"
-        ],
-        "best_boost_comments": 0,
-        "best_boost_notes_engaged": 0,
-        "restacks_with_comment_this_week": 0,
-        "first_timers_welcomed": 0,
-        "boosts_dropped_this_week": 1,
-        "current_streak": 7
-      },
-      {
-        "name": "KJ Green (Solo Star)",
-        "url": "https://substack.com/@insidesolostar",
-        "badges": [
-          "streak_silver"
-        ],
-        "best_boost_comments": 0,
-        "best_boost_notes_engaged": 0,
+        "best_boost_comments": 4,
+        "best_boost_notes_engaged": 4,
         "restacks_with_comment_this_week": 0,
         "first_timers_welcomed": 0,
         "boosts_dropped_this_week": 1,
@@ -1971,19 +2004,6 @@
         ],
         "best_boost_comments": 3,
         "best_boost_notes_engaged": 3,
-        "restacks_with_comment_this_week": 0,
-        "first_timers_welcomed": 0,
-        "boosts_dropped_this_week": 1,
-        "current_streak": 6
-      },
-      {
-        "name": "Natasha P. Wilson, PhD",
-        "url": "https://substack.com/@natashapwilsonphd",
-        "badges": [
-          "streak_bronze"
-        ],
-        "best_boost_comments": 4,
-        "best_boost_notes_engaged": 4,
         "restacks_with_comment_this_week": 0,
         "first_timers_welcomed": 0,
         "boosts_dropped_this_week": 1,
